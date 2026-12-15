@@ -81,6 +81,16 @@ docker compose up -d --build
    - **Frontend (Interface):** http://localhost:8501
    - **Backend (Documentação):** http://localhost:8000/docs
 
+## 📚 Documentação
+
+A documentação completa do desenvolvimento está na pasta [`docs/`](docs/README.md):
+
+- [Requisitos Funcionais](docs/01-requisitos-funcionais.md)
+- [Diário de Bordo](docs/02-diario-de-bordo.md)
+- [Interface](docs/03-interface.md)
+- [Plano de Testes](docs/04-plano-de-testes.md)
+- [Relatório de Testes](docs/05-relatorio-de-testes.md)
+
 ## 👨‍💻 Desenvolvedor
 Desenvolvido por Felipe Banda
 - [LinkedIn](https://linkedin.com/in/felipe-banda)
