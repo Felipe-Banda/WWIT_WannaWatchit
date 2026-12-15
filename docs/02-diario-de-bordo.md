@@ -13,7 +13,7 @@
 - Início dos estudos sobre API, FastAPI e Swagger.
 
 **23/09/2026**
-- Desenvolvimento de um pequeno projeto para prática de FastAPI e Swagger: `PJ_003_API_Calculadora`.
+- Desenvolvimento de um pequeno projeto para prática de FastAPI e Swagger: ([PJ_003_API_Calculadora](https://github.com/Felipe-Banda/prog-python/tree/main/Projetos/PJ_003_API_Calculadora)).
 - Pesquisa sobre Docker para estruturação do escopo do projeto.
 
 **24/09/2026 – 26/09/2026**
